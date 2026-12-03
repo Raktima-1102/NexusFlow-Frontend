@@ -140,6 +140,16 @@ Sensor readings, alert generation, and workflow execution in this frontend are s
 
 Developed collaboratively as part of a team project.
 
+## Live Demo
+
+[View Live Website](https://nexus-flow-frontend-orcin.vercel.app/)
+
+## Links
+
+- **Live Demo:** https://nexus-flow-frontend-orcin.vercel.app/
+- **GitHub Repository:** https://github.com/Raktima-1102/NexusFlow-Frontend
+- **GitHub Profile:** https://github.com/Raktima-1102
+
 ## Author
 
 **Raktima Paul**
