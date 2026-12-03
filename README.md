@@ -1,16 +1,152 @@
-# React + Vite
+# NexusFlow — Visual Workflow Builder & IoT Monitoring Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React-based visual workflow builder and IoT monitoring dashboard designed to create, manage, and simulate sensor-based automation workflows.
 
-Currently, two official plugins are available:
+NexusFlow provides an interactive workspace where users can build workflows using connected nodes, monitor simulated sensor readings, manage alerts, and explore workflow execution.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+### Visual Workflow Builder
+- Interactive drag-and-drop workflow canvas.
+- Create and connect Sensor Input, Data Processing, and Alert Generation nodes.
+- Edit node names, descriptions, and configuration settings.
+- Add, move, connect, and delete workflow nodes.
+- Save, reset, and validate workflows.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Live Sensor Monitoring
+- Simulated temperature sensor readings.
+- Automatic temperature updates.
+- Start and stop monitoring.
+- Live monitoring statistics.
 
-## Expanding the Oxlint configuration
+### Alert Management
+- Temperature-based alert generation.
+- Configurable alert thresholds.
+- Severity-based alert management.
+- Alert statistics and monitoring status.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Workflow Execution
+- Frontend workflow execution simulation.
+- Workflow node and connection tracking.
+- Execution history and status information.
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| Vite | Development and build tool |
+| JavaScript | Application logic |
+| CSS | Styling and responsive layouts |
+| React Flow (`@xyflow/react`) | Interactive workflow canvas |
+| Lucide React | Icons |
+| Local Storage | Saving workflow data locally |
+
+## Project Structure
+
+```text
+NexusFlow-Frontend/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── AlertManagement.jsx
+│   │   ├── LiveSensorMonitoring.jsx
+│   │   ├── Sidebar.jsx
+│   │   ├── StatCard.jsx
+│   │   ├── Topbar.jsx
+│   │   ├── WorkflowCanvas.jsx
+│   │   ├── WorkflowExecution.jsx
+│   │   └── WorkflowNodes.jsx
+│   ├── pages/
+│   │   └── Dashboard.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## Getting Started
+
+### Prerequisites
+- Node.js
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Raktima-1102/NexusFlow-Frontend.git
+```
+
+Navigate into the project:
+
+```bash
+cd NexusFlow-Frontend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+### Production Build
+
+```bash
+npm run build
+```
+
+## My Contribution
+
+**Role: Frontend Developer**
+
+As a frontend developer on the NexusFlow team, I worked on building the user interface and interactive workflow experience.
+
+My contributions include:
+
+- Setting up the React + Vite frontend.
+- Developing the dashboard layout and navigation.
+- Building the interactive workflow editor using React Flow.
+- Creating custom sensor, processing, and alert nodes.
+- Implementing node configuration and workflow interactions.
+- Developing simulated live sensor monitoring.
+- Building temperature-based alert management.
+- Creating the frontend workflow execution interface.
+- Connecting dashboard statistics with monitoring and alert components.
+
+## Project Notes
+
+This repository contains my frontend contribution to the collaborative NexusFlow internship project.
+
+Sensor readings, alert generation, and workflow execution in this frontend are simulated. Backend API and database integration are separate team responsibilities and are not represented as completed functionality here.
+
+## Team Project
+
+**NexusFlow — Infotact Solutions Internship Project**
+
+Developed collaboratively as part of a team project.
+
+## Author
+
+**Raktima Paul**
+
+- GitHub: [@Raktima-1102](https://github.com/Raktima-1102)
+- Project Repository: [NexusFlow-Frontend](https://github.com/Raktima-1102/NexusFlow-Frontend)
+
+---
+
+*Built with React, creativity, and a passion for developing interactive digital experiences.*
